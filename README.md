@@ -1,12 +1,16 @@
-# Peripheral
+# DeskVitals
 
-**A precision diagnostic suite for every input and output device on your desk.**
+**A bedside monitor for your hardware.**
 
-Peripheral is a single-page, browser-native console that verifies the health of your **keyboard, mouse, webcam, microphone, and headphones** — each under its own dedicated module, all wrapped in one coherent editorial design.
+DeskVitals is a single-page, browser-native console that checks the vital signs of your **keyboard, mouse, webcam, microphone, and headphones**. Each peripheral gets its own ward; the whole chart lives under one editorial design.
 
-> No downloads. No accounts. No tracking. No server. Every test runs in the tab in front of you.
+> No downloads. No accounts. No tracking. No server. Every workup runs in the tab in front of you.
 
 ---
+
+## The monitor
+
+The homepage opens on a live hospital-style vital screen — phosphor-green ECG trace, cyan pulse-oximeter wave, numeric readouts for your browser's real measurements (frame rate, cores, memory, RTT, device-pixel ratio). It sets the tone for the rest of the site: you are the patient, and your desk is the patient's body.
 
 ## Modules
 
@@ -24,12 +28,13 @@ Every module has its own route (`/keyboard`, `/mouse`, `/webcam`, `/microphone`,
 
 ## Design
 
-Peripheral is deliberately _not_ another generic tester site:
+DeskVitals is deliberately _not_ another generic tester site:
 
 - **Editorial typography** — Instrument Serif display, Inter Tight body, JetBrains Mono for every readout.
 - **Warm paper, deep ink, electric ultramarine.** Hairline rules and numbered sections (§ 01 / § 02) replace drop shadows and rounded cards.
 - **One design language, five modules.** All testers share a layout grammar so switching between them is frictionless.
-- **Dark mode** honors `prefers-color-scheme` and remembers your choice in `localStorage` — an `InstrumentSerif` × phosphor-lime aesthetic.
+- **A hospital monitor on the front page** — phosphor-green ECG trace over a fine grid, numeric vitals beside it, stable / alarm / sweep chrome. A knowing visual anchor for the name.
+- **Dark mode** honors `prefers-color-scheme` and remembers your choice in `localStorage`.
 
 ---
 
@@ -67,7 +72,7 @@ npm run lint         # ESLint via Next.js
 ```
 app/
   layout.tsx                # root layout, fonts, header/footer
-  page.tsx                  # /  dashboard (hero + module grid + philosophy + CTA)
+  page.tsx                  # /  dashboard (hero + vital screen + modules + CTA)
   globals.css               # design tokens, typography, utilities
   keyboard/page.tsx         # /keyboard
   mouse/page.tsx            # /mouse
@@ -81,8 +86,9 @@ components/
   theme-init.tsx            # pre-hydration theme script
   theme-toggle.tsx
   marquee.tsx
-  system-readout.tsx        # live browser / hardware readout on the homepage
-  ui.tsx                    # Button, Spec row, Tick, ModuleHeader, Panel
+  vital-screen.tsx          # canvas-rendered ECG + pleth hospital monitor
+  system-readout.tsx        # live browser / hardware readout helper
+  ui.tsx                    # Button, Spec row, ModuleHeader, Panel
   keyboard/keyboard-tester.tsx
   mouse/mouse-tester.tsx
   webcam/webcam-tester.tsx
@@ -99,7 +105,7 @@ lib/
 
 ## Deployment
 
-Peripheral is built to deploy on Vercel. Every module page is static and shipped as prerendered HTML — client components kick in only once you interact.
+DeskVitals is built to deploy on Vercel. Every module page is static and shipped as prerendered HTML — client components kick in only once you interact.
 
 ```bash
 vercel          # preview
@@ -110,7 +116,7 @@ vercel --prod   # production
 
 ## Privacy
 
-Peripheral is a **client-only** app. There is no server-side logging, no analytics, no third-party scripts. When you grant camera or microphone access, the stream is processed in-browser via `MediaStream` and `AudioContext` and is never transmitted off-device.
+DeskVitals is a **client-only** app. There is no server-side logging, no analytics, no third-party scripts. When you grant camera or microphone access, the stream is processed in-browser via `MediaStream` and `AudioContext` and is never transmitted off-device.
 
 ---
 

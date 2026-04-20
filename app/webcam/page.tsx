@@ -3,7 +3,7 @@ import { ModuleHeader } from "@/components/ui";
 import { getModule } from "@/lib/modules";
 
 export const metadata = {
-  title: "Webcam — Peripheral",
+  title: "Webcam — DeskVitals",
 };
 
 export default function WebcamPage() {

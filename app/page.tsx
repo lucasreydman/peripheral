@@ -1,18 +1,17 @@
 import Link from "next/link";
 import { modules } from "@/lib/modules";
-import { SystemReadout } from "@/components/system-readout";
 import { Marquee } from "@/components/marquee";
+import { VitalScreen } from "@/components/vital-screen";
 
 export default function Home() {
   return (
     <>
       {/* ========= HERO ========= */}
       <section className="bg-paper-grid hr-b relative overflow-hidden">
-        <div className="max-w-[1360px] mx-auto px-5 md:px-8 pt-16 md:pt-24 pb-16 md:pb-24 grid grid-cols-12 gap-6">
-          {/* Left meta column */}
+        <div className="max-w-[1360px] mx-auto px-5 md:px-8 pt-16 md:pt-24 pb-16 md:pb-20 grid grid-cols-12 gap-6">
           <div className="col-span-12 md:col-span-3 flex flex-col justify-between gap-6">
             <div>
-              <div className="label">Index</div>
+              <div className="label">Chart</div>
               <div className="label mt-1">01 — 2026</div>
             </div>
             <div className="hidden md:block">
@@ -35,56 +34,32 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Display headline */}
           <div className="col-span-12 md:col-span-9">
             <h1 className="display text-[15vw] md:text-[11vw] lg:text-[9.5rem] leading-[0.88] text-ink">
-              Test your
+              Your desk
               <br />
-              <span className="display-italic text-accent">peripherals</span>
+              has <span className="display-italic text-accent">vitals</span>
               <span className="display text-ink">.</span>
             </h1>
-            <div className="mt-10 grid grid-cols-12 gap-6">
-              <p className="col-span-12 md:col-span-7 text-xl md:text-2xl leading-snug text-ink-2 max-w-2xl">
-                A precision diagnostic console for every input and output
-                device on your desk.{" "}
-                <span className="display-italic text-ink-muted">
-                  Keyboard, mouse, camera, microphone, headphones
-                </span>{" "}
-                — measured, charted, and certified in the browser.
-              </p>
-              <div className="col-span-12 md:col-span-5 md:pl-8 md:hr-l">
-                <SystemReadout />
-              </div>
-            </div>
+            <p className="mt-10 col-span-12 md:col-span-8 text-xl md:text-2xl leading-snug text-ink-2 max-w-3xl">
+              DeskVitals is a bedside monitor for your hardware.
+              {" "}
+              <span className="display-italic text-ink-muted">
+                Keyboard, mouse, camera, microphone, headphones
+              </span>
+              {" "}— charted, auscultated, and cleared for duty, all in the browser.
+            </p>
           </div>
         </div>
 
-        {/* Corner marks */}
-        <span
-          aria-hidden
-          className="absolute top-3 left-3 mono text-[10px] text-ink-faint"
-        >
-          ┌
-        </span>
-        <span
-          aria-hidden
-          className="absolute top-3 right-3 mono text-[10px] text-ink-faint"
-        >
-          ┐
-        </span>
-        <span
-          aria-hidden
-          className="absolute bottom-3 left-3 mono text-[10px] text-ink-faint"
-        >
-          └
-        </span>
-        <span
-          aria-hidden
-          className="absolute bottom-3 right-3 mono text-[10px] text-ink-faint"
-        >
-          ┘
-        </span>
+        <span aria-hidden className="absolute top-3 left-3 mono text-[10px] text-ink-faint">┌</span>
+        <span aria-hidden className="absolute top-3 right-3 mono text-[10px] text-ink-faint">┐</span>
+        <span aria-hidden className="absolute bottom-3 left-3 mono text-[10px] text-ink-faint">└</span>
+        <span aria-hidden className="absolute bottom-3 right-3 mono text-[10px] text-ink-faint">┘</span>
       </section>
+
+      {/* ========= VITAL MONITOR ========= */}
+      <VitalScreen />
 
       {/* ========= MARQUEE ========= */}
       <Marquee>
@@ -100,8 +75,8 @@ export default function Home() {
       <section className="hr-t hr-b">
         <div className="max-w-[1360px] mx-auto px-5 md:px-8 pt-12 pb-4 flex items-baseline justify-between">
           <div className="flex items-baseline gap-4">
-            <span className="label">§ 02</span>
-            <h2 className="display text-3xl md:text-5xl">Diagnostic modules</h2>
+            <span className="label">§ 03</span>
+            <h2 className="display text-3xl md:text-5xl">Diagnostic workups</h2>
           </div>
           <span className="label hidden md:inline">
             {modules.length} modules · ∞ passes
@@ -139,17 +114,16 @@ export default function Home() {
             </Link>
           ))}
 
-          {/* Closing slot — manifesto */}
           <div className="col-span-12 md:col-span-6 lg:col-span-4 hr-b px-6 py-10 md:py-12 min-h-[280px] flex flex-col justify-between bg-card/50">
             <div>
-              <div className="label">Philosophy</div>
+              <div className="label">Attending philosophy</div>
               <p className="mt-6 display-italic text-2xl md:text-3xl leading-tight">
                 &ldquo;The best diagnostic is the one you&rsquo;ll actually
                 run.&rdquo;
               </p>
             </div>
             <p className="mono text-xs text-ink-muted">
-              — Every test in Peripheral finishes in under sixty seconds.
+              — Every test in DeskVitals finishes in under sixty seconds.
             </p>
           </div>
         </div>
@@ -159,7 +133,7 @@ export default function Home() {
       <section className="hr-b">
         <div className="max-w-[1360px] mx-auto px-5 md:px-8 py-16 md:py-24 grid grid-cols-12 gap-8">
           <div className="col-span-12 md:col-span-4">
-            <div className="label">§ 03</div>
+            <div className="label">§ 04</div>
             <h2 className="display text-5xl md:text-6xl mt-3">
               Better than the
               <br />
@@ -171,12 +145,12 @@ export default function Home() {
               {
                 k: "01",
                 t: "No ads, no tracking",
-                b: "Competitors fund themselves on banners and affiliate redirects. Peripheral runs locally and ships nothing to a server — it has no server.",
+                b: "Competitors fund themselves on banners and affiliate redirects. DeskVitals runs locally and ships nothing to a server — it has no server.",
               },
               {
                 k: "02",
                 t: "One console, five modules",
-                b: "Instead of a scattered set of single-purpose sites, every test lives under one coherent design. Switch modules from the same header.",
+                b: "Instead of a scattered set of single-purpose sites, every test lives under one coherent chart. Switch rooms from the same header.",
               },
               {
                 k: "03",
@@ -185,7 +159,7 @@ export default function Home() {
               },
               {
                 k: "04",
-                t: "Platform-native",
+                t: "Platform-native instruments",
                 b: "Pointer Events, MediaStream, Web Audio, Keyboard API. No proprietary shims, no Flash-era fallbacks, no install prompts.",
               },
             ].map((x) => (
@@ -204,7 +178,7 @@ export default function Home() {
       {/* ========= CTA ========= */}
       <section className="hr-b bg-noise relative">
         <div className="max-w-[1360px] mx-auto px-5 md:px-8 py-20 md:py-28 relative z-10">
-          <div className="label">§ 04 — Begin</div>
+          <div className="label">§ 05 — Admit</div>
           <h2 className="display text-6xl md:text-9xl mt-4 leading-[0.9] max-w-5xl">
             Start with any
             <br />

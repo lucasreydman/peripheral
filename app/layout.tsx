@@ -28,13 +28,13 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Peripheral — a precision diagnostic suite",
+  title: "DeskVitals — a bedside monitor for your hardware",
   description:
-    "Peripheral is an all-in-one diagnostic console for your keyboard, mouse, webcam, microphone and headphones. Runs entirely in the browser.",
+    "DeskVitals is an all-in-one diagnostic console for your keyboard, mouse, webcam, microphone and headphones. A bedside monitor for your desk, running entirely in the browser.",
   openGraph: {
-    title: "Peripheral",
+    title: "DeskVitals",
     description:
-      "A precision diagnostic suite for every input and output device you own.",
+      "A bedside monitor for every input and output device you own.",
     type: "website",
   },
 };

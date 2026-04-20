@@ -7,11 +7,11 @@ export function SiteFooter() {
       <div className="max-w-[1360px] mx-auto px-5 md:px-8 py-12 grid grid-cols-12 gap-8">
         <div className="col-span-12 md:col-span-5">
           <h3 className="display text-5xl md:text-6xl">
-            Peripheral<span className="display-italic text-ink-muted">.</span>
+            DeskVitals<span className="display-italic text-ink-muted">.</span>
           </h3>
           <p className="mt-4 max-w-sm text-ink-muted">
-            A precision diagnostic suite for keyboard, mouse, webcam,
-            microphone and headphones — runs entirely in your browser.
+            A bedside monitor for your hardware — keyboard, mouse, webcam,
+            microphone and headphones — charted entirely in your browser.
           </p>
         </div>
 
@@ -34,7 +34,7 @@ export function SiteFooter() {
           <ul className="space-y-2">
             <li>
               <a
-                href="https://github.com/lucasreydman/peripheral"
+                href="https://github.com/lucasreydman/deskvitals"
                 className="ink-link"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -63,7 +63,7 @@ export function SiteFooter() {
 
       <div className="hr-t">
         <div className="max-w-[1360px] mx-auto px-5 md:px-8 py-4 flex flex-wrap items-center justify-between gap-2 label">
-          <span>© {new Date().getFullYear()} Peripheral</span>
+          <span>© {new Date().getFullYear()} DeskVitals</span>
           <span>
             <span className="live-dot mr-2" aria-hidden />
             All systems operational

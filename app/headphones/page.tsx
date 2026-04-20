@@ -3,7 +3,7 @@ import { ModuleHeader } from "@/components/ui";
 import { getModule } from "@/lib/modules";
 
 export const metadata = {
-  title: "Headphones — Peripheral",
+  title: "Headphones — DeskVitals",
 };
 
 export default function HeadphonesPage() {

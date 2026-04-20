@@ -3,7 +3,7 @@ import { ModuleHeader } from "@/components/ui";
 import { getModule } from "@/lib/modules";
 
 export const metadata = {
-  title: "Microphone — Peripheral",
+  title: "Microphone — DeskVitals",
 };
 
 export default function MicPage() {

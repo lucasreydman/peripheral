@@ -2,7 +2,7 @@
 export function ThemeInit() {
   const src = `(() => {
     try {
-      const t = localStorage.getItem('peripheral-theme');
+      const t = localStorage.getItem('deskvitals-theme');
       const d = t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches);
       if (d) document.documentElement.setAttribute('data-theme','dark');
     } catch (e) {}

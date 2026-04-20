@@ -1,4 +1,4 @@
-# Peripheral — CLAUDE.md
+# DeskVitals — CLAUDE.md
 
 Guidance for any AI agent (Claude Code, Cursor, Copilot, etc.) working in this repo.
 
@@ -6,7 +6,7 @@ Guidance for any AI agent (Claude Code, Cursor, Copilot, etc.) working in this r
 
 ## What this project is
 
-Peripheral is a **single-page, browser-native diagnostic console** that combines five peripheral testers — keyboard, mouse, webcam, microphone, headphones — into one coherent site. Everything runs client-side using Web Platform APIs; there is no backend.
+DeskVitals is a **single-page, browser-native diagnostic console** that combines five peripheral testers — keyboard, mouse, webcam, microphone, headphones — into one coherent site. Everything runs client-side using Web Platform APIs; there is no backend.
 
 The product differentiates on **design** (editorial typography, warm paper palette, hairline rules) and **cohesion** (one nav, one layout grammar for every module).
 
@@ -79,7 +79,7 @@ When you change anything in the app, **run `npm run build` before committing** t
 
 - No network requests are made from the app other than the Next.js chunk + font files from Google Fonts (via `next/font`, self-hosted at build time).
 - `MediaStream` objects (camera/mic) are never sent to a server.
-- No cookies. `localStorage` only stores the `peripheral-theme` preference.
+- No cookies. `localStorage` only stores the `deskvitals-theme` preference.
 
 If you add a feature, check that these three still hold.
 
