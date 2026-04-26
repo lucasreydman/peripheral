@@ -199,7 +199,7 @@ export function WebcamTester() {
                         Grant camera access.
                       </p>
                       <p className="text-ink-muted mt-3 max-w-md mx-auto">
-                        Peripheral only uses the feed in this browser tab — no
+                        DeskVitals only uses the feed in this browser tab — no
                         server is contacted.
                       </p>
                       <div className="mt-5 flex justify-center gap-2">
@@ -308,7 +308,7 @@ export function WebcamTester() {
             {snap && (
               <div className="mt-8">
                 <div className="label mb-2">Latest snapshot</div>
-                <a href={snap} download="peripheral-snapshot.png">
+                <a href={snap} download="deskvitals-snapshot.png">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={snap}
